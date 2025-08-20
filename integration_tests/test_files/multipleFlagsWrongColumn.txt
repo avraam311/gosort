@@ -1,0 +1,4 @@
+food host 10
+egg fly 1
+cow eat 2
+there here 20
